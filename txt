@@ -1,0 +1,19 @@
+[Server Loader]  --->  [Component Props]  --->  [useState + filtering]  --->  [UI with animation]
+    |
+    | fetch projects
+    v
+{ projects: [...] }  
+         |
+         v
+ ProjectsPage({ loaderData })
+         |
+         v
+  selectedCategory = "All"
+  currentPage = 1
+         |
+         v
+Filter + Paginate
+         |
+         v
+Render categories + current projects 
+(with Framer Motion animation)
